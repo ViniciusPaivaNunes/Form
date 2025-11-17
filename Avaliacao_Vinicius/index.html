@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Escola de Magia e Bruxaria de Hogwarts</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="logo">
+     
+      <span>Hogwarts</span>
+    </div>
+
+    <nav class="menu">
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#casas">Casas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-conteudo">
+        <h1>Escola de Magia e Bruxaria de Hogwarts</h1>
+        <p>
+          A instituição de ensino de magia mais famosa do mundo bruxo.  
+          Tradicional, segura e cheia de encantos (alguns literalmente).
+        </p>
+        <a href="#sobre" class="btn-primario">Conheça a escola</a>
+      </div>
+    </section>
+
+    <section class="banner" aria-label="Destaques de Hogwarts">
+      <div class="banner-textos">
+        <h2 id="banner-titulo"></h2>
+        <p id="banner-descricao"></p>
+      </div>
+      <div class="banner-controles">
+        <button id="banner-anterior" type="button">◀ Anterior</button>
+        <button id="banner-proximo" type="button">Próximo ▶</button>
+      </div>
+    </section>
+
+    <section id="sobre" class="secao">
+      <h2>Sobre Hogwarts</h2>
+      <p>
+        Hogwarts é uma escola de magia localizada em um enorme castelo antigo,
+        cercado por montanhas, um lago e uma floresta proibida.
+        Seu objetivo é formar bruxos e bruxas responsáveis, dominando
+        feitiços, poções e criaturas mágicas.
+      </p>
+      <p>
+        Os alunos vivem em regime de internato, divididos em casas,
+        e participam de aulas práticas e teóricas, eventos esportivos como o
+        Quadribol e atividades extracurriculares mágicas.
+      </p>
+    </section>
+
+    <section id="casas" class="secao">
+      <h2>Casas de Hogwarts</h2>
+
+      <div class="casas-grid">
+        <article class="casa-card">
+          <h3>Grifinória</h3>
+          <p>Valoriza coragem, bravura e determinação.</p>
+        </article>
+
+        <article class="casa-card">
+          <h3>Sonserina</h3>
+          <p>Valoriza ambição, astúcia e liderança.</p>
+        </article>
+
+        <article class="casa-card">
+          <h3>Corvinal</h3>
+          <p>Valoriza inteligência, criatividade e sabedoria.</p>
+        </article>
+
+        <article class="casa-card">
+          <h3>Lufa-Lufa</h3>
+          <p>Valoriza lealdade, paciência e trabalho duro.</p>
+        </article>
+      </div>
+    </section>
+
+   <section id="contato" class="secao contato">
+  <h2>Contato</h2>
+  <p>
+    Este formulário é apenas ilustrativo para o trabalho da faculdade.
+  </p>
+
+  <form class="form-contato" id="form-contato">
+    <div class="grupo-campo">
+      <label for="nome">Nome completo</label>
+      <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+    </div>
+
+    <div class="grupo-campo">
+      <label for="email">E-mail</label>
+      <input type="email" id="email" name="email" placeholder="exemplo@hogwarts.br">
+    </div>
+
+    <div class="grupo-campo">
+      <label for="tipo">Você é</label>
+      <select id="tipo" name="tipo">
+        <option value="">Selecione</option>
+        <option value="aluno">Aluno</option>
+        <option value="professor">Professor</option>
+        <option value="responsavel">Responsável</option>
+        <option value="visitante">Visitante</option>
+      </select>
+    </div>
+
+    <div class="grupo-campo">
+      <label for="mensagem">Mensagem</label>
+      <textarea id="mensagem" name="mensagem" rows="4" placeholder="Como podemos ajudar?"></textarea>
+    </div>
+
+    <button type="submit" class="btn-primario">Enviar</button>
+  </form>
+</section>
+
+  </main>
+
+  <footer class="rodape">
+    <p>&copy; 2025 Escola de Magia e Bruxaria de Hogwarts – Projeto acadêmico.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
